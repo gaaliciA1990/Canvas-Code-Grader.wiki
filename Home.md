@@ -12,13 +12,13 @@ We have documented our architectural design for the entire system, as well as pr
 
 [Technical Specification Doc](https://github.com/Canvas-Code-Capstone/Canvas-Code/wiki/Canvas-Code-Grader-Technical-Specification)
 
-[Canvas Code Grader Set Up Guide](https://github.com/Canvas-Code-Capstone/Canvas-Code/wiki/Canvas-Code-Grader-Extension-Set-Up-Guide)
+[Chrome Extension Set Up Guide](https://github.com/gaaliciA1990/Canvas-Code-Grader/wiki/Chrome-Extension-Set-Up-Guide)
 
-[Canvas Code Grader SSH Terminal Set Up Guide](https://github.com/Canvas-Code-Capstone/Canvas-Code/wiki/Canvas-Code-Grader-SSH-Terminal-Set-Up-Guide)
+[SSH Terminal Set Up Guide](https://github.com/gaaliciA1990/Canvas-Code-Grader/wiki/SSH-Terminal-Set-Up-Guide)
 
-[Canvas Code Grader Spring-Boot Set Up Guide](https://github.com/Canvas-Code-Capstone/Canvas-Code/wiki/Canvas-Code-Spring-Boot-Set-Up-Guide)
+[Spring-Boot Set Up Guide](https://github.com/gaaliciA1990/Canvas-Code-Grader/wiki/Spring-Boot-Set-Up-Guide)
 
-[Canvas Code Grader API Documentation](https://github.com/Canvas-Code-Capstone/Canvas-Code/wiki/Canvas-Code-Grader-API-Documentation)
+[API Documentation]()
 
 # Developers
 [fkogge](https://github.com/fkogge),
