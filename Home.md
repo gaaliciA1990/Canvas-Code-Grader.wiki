@@ -18,7 +18,7 @@ We have documented our architectural design for the entire system, as well as pr
 
 [Spring-Boot Set Up Guide](https://github.com/gaaliciA1990/Canvas-Code-Grader/wiki/Spring-Boot-Set-Up-Guide)
 
-[API Documentation]()
+[API Documentation](https://github.com/gaaliciA1990/Canvas-Code-Grader/blob/master/backend/chromeApiServer/swagger.yaml)
 
 # Developers
 [fkogge](https://github.com/fkogge),
