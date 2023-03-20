@@ -10,6 +10,8 @@ Our solution is a browser extension, starting with a chrome extension applicatio
 # Documentation
 We have documented our architectural design for the entire system, as well as provided guides for setting up each component of the extension application. Please review the links below to learn more about our application. 
 
+[Business Requirements Doc](https://github.com/gaaliciA1990/Canvas-Code-Grader/wiki/Business-Requirements)
+
 [Technical Specification Doc](https://github.com/Canvas-Code-Capstone/Canvas-Code/wiki/Canvas-Code-Grader-Technical-Specification)
 
 [Chrome Extension Set Up Guide](https://github.com/gaaliciA1990/Canvas-Code-Grader/wiki/Chrome-Extension-Set-Up-Guide)
